@@ -18,7 +18,7 @@ cask "runrook" do
   # RunRook updates itself (Sparkle, signed), so `brew upgrade` leaves it alone unless asked with --greedy.
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "RunRook.app"
 
