@@ -8,6 +8,9 @@ This installs the same signed and notarized RunRook that [runrook.app](https://r
 [releases page](https://github.com/Adineh55/RunRook/releases) offer, into Applications. macOS 14 or
 later on Apple silicon.
 
+- **Use the full name above.** Since Homebrew 6, a non-official tap must be trusted before Homebrew
+  loads anything from it; installing by the full name trusts just this one cask. If you `brew tap`
+  first and install by the short name, run `brew trust --cask adineh55/tap/runrook` before it.
 - **Updates:** RunRook updates itself. You don't need `brew upgrade`; if you want it anyway, use
   `brew upgrade --cask --greedy runrook`.
 - **The `runrook` command:** versions after 0.3.0 link `runrook` into Homebrew's bin folder
