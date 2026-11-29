@@ -25,6 +25,8 @@ later on Apple silicon.
 
 Only the cask: one small file naming a release, its address and its SHA-256. Homebrew checks the
 download against that hash before installing, and RunRook's releases can't be changed once published.
+From 0.3.1 the cask also refuses to install an app that isn't signed by RunRook's Developer ID team
+(Horizon Path SPC, B96DZZW55C), and a weekly check fails if the file was changed by hand.
 The file is written by RunRook's release process whenever a release goes out; nobody edits it by hand.
 RunRook's source is private.
 
