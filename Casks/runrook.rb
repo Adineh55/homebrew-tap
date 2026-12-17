@@ -1,8 +1,8 @@
 # Written by RunRook's release process from the release it just published. Don't edit it by hand:
 # the next release replaces this file.
 cask "runrook" do
-  version "0.4.0"
-  sha256 "0789b2dfa7498c53519cf9c86387d5954fc62a229db368881092677de3a321b4"
+  version "0.5.0"
+  sha256 "567572eaad59953843389a99dd544280d7b5a627f3169edc5148aee51ba8311e"
 
   url "https://github.com/Adineh55/RunRook/releases/download/v#{version}/RunRook-#{version}.dmg",
       verified: "github.com/Adineh55/RunRook/"
